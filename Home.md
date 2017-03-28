@@ -1,11 +1,20 @@
 PowerShell script for displaying and picking Washington State lottery game winning numbers.
 
 The current supported games are **PowerBall, MegaMillions, Lotto, Hit5, Match4 and DailyGame**.
-***
+
 To get detailed help information and/or examples of executing **Get-JackPot.ps1** can be
 displayed by entering, the following command.
 
     PS> get-help Get-JackPot -full
+
+***
+
+Script | Description
+------ | -----------
+[[Setting up Get-JackPot | https://github.com/cadayton/JackPot/wiki/Setup]] | Installing & Configuring Get-JackPot
+[[The Game Workflow | https://github.com/cadayton/JackPot/wiki/Game-Workflow]] | Basic execution steps and examples
+
+***
 
 The first execution should specify the '-update' option.  This will create the history file,
 named, **JackPort-Results.csv** in the execution folder location.

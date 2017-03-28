@@ -8,4 +8,6 @@ The output should appear simliar to this.
 
 If errors occurred executing the above command, then resolve the issue before executing anyother commands.
 
-The above command invokes a web request to http://www.walottery.com/WinningNumbers and extracts the game data to be displayed on the PowerShell console.
+The above command invokes a web request to http://www.walottery.com/WinningNumbers and extracts the game data to be displayed on the PowerShell console. No data on your local computer is updated when running this command.
+***
+
