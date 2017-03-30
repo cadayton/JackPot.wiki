@@ -26,9 +26,9 @@ On the day of the game, enter the following command to pick winning numbers for 
 
 Generates 2 sets winning numbers for the 'PowerBall' game and places the bets into the file, **JackPot-Picks.csv**.
 
-Example Output:
-    PowerBall Game (1):  16 23 25 32 64 09
-    PowerBall Game (2):  25 28 40 52 64 21
+    Example Output:
+      PowerBall Game (1):  16 23 25 32 64 09
+      PowerBall Game (2):  25 28 40 52 64 21
 
 With these numbers in hand, go to your local lottery store and complete the game card.
 
