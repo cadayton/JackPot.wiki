@@ -8,7 +8,7 @@ Date | Version | Description
 
 The code structure of the **Get-JackPot** script (spacing, indentation and etc... ) is influenced on how Visual Studio Code does code folding.  The code folding feature in vscode is something I try to leverage has much as possible.  When opening the script in vscode, my first command is always 'Ctrl+K+0'. This will colapse the 700 hundred lines of code so it can be displayed on a single page.
 
-![VScode](https://github.com/cadayton/JackPot/wiki/Images/VSCode.png)
+![JackPot](https://github.com/cadayton/JackPot/wiki/Images/VScode.png)
 
 ** Modifying the game selection numbers **
 
