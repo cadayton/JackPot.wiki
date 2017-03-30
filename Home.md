@@ -9,10 +9,11 @@ displayed by entering, the following command.
 
 ***
 
-Script | Description
+Topic | Description
 ------ | -----------
 [[Setting up Get-JackPot | https://github.com/cadayton/JackPot/wiki/Setup]] | Installing & Configuring Get-JackPot
 [[The Game Workflow | https://github.com/cadayton/JackPot/wiki/Game-Workflow]] | Routine steps and examples for playing a lottery game.
 [[Other Commands | https://github.com/cadayton/JackPot/wiki/Other-Commands]] | Other useful commands that can be ran.
+[[Version History | https://github.com/cadayton/JackPot/wiki/Version-History]] | Change History and developer notes.
 
 ***
