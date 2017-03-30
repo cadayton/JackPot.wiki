@@ -4,18 +4,23 @@ Date | Version | Description
 03/24/2017 | 2.0.0 | Added feature to generate a set of winning numbers.
 ***
 
-** Code Structure **
+# Code Structure
 
 The code structure of the **Get-JackPot** script (spacing, indentation and etc... ) is influenced on how Visual Studio Code does code folding.  The code folding feature in vscode is something I try to leverage has much as possible.  When opening the script in vscode, my first command is always 'Ctrl+K+0'. This will colapse the 700 hundred lines of code so it can be displayed on a single page.
 
 ![JackPot](https://github.com/cadayton/JackPot/wiki/Images/VScode.png)
+***
 
-** Modifying the game selection numbers **
+# Modifying the game selection numbers
 
 The selection of game numbers is randomly choosen based on a set of numbers defined in an array collections of objects containing 2 or 3 fields separated by a comma depending on the game.
 
 ![Numbers](https://github.com/cadayton/JackPot/wiki/Images/GameNumbers.png)
 
-The $HotArray definition as shown above consists of a set of numbers that are most frequently choosen for each game.  The first field is always the game name and the second field in always a pool of numbers that will be randomly choosen for the game.
+The $HotArray definition as shown above consists of a set of numbers that are most frequently choosen for each game.  The first field is always the name of the game and the second field in always a pool of numbers. Numbers selected for each game played are randomly selected from the game's pool of numbers.
 
-PowerBall and MegaMillion are unique in that they have a second set of numbers upon which a random selection of a single number is performed.
+PowerBall and MegaMillion are unique in that they have a second pool of numbers upon which a random selection of a single number is performed.  I call this the game ball, but offically they are named the PowerBall and the MegaBall.
+
+If desired, the set of numbers in the pool can be anything you desire.  I just happened to use numbers that are most frequently drawn for each game.
+
+By default, the $HotArray is always used as the pool of numbers to be used for number selection.  Another array called $AllArray contains all of the available numbers for each game.  It is possible to modify the default to be this pools of numbers for selection.  See the documentation on how to change the default selection pool.
