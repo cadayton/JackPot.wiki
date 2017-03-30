@@ -24,27 +24,31 @@ On the day of the game, enter the following command to pick winning numbers for 
 
     PS> Get-JackPot -update -picker -game PowerBall -count 2
 
-Generates 2 sets winning numbers for the 'PowerBall' gam and places the bets into the file, **JackPot-Picks.csv**.
+Generates 2 sets winning numbers for the 'PowerBall' game and places the bets into the file, **JackPot-Picks.csv**.
 
 Example Output:
-  PowerBall Game (1):  16 23 25 32 64 09
-  PowerBall Game (2):  25 28 40 52 64 21
+    PowerBall Game (1):  16 23 25 32 64 09
+    PowerBall Game (2):  25 28 40 52 64 21
 
 With these numbers in hand, go to your local lottery store and complete the game card.
 
 By default only the most frequent winning numbers for the game are candidiates for selection.  The default selection process
-can be overridden by specified '-all' option.  See the develper notes on how to specify your own set of favorvite numbers for each game.
+can be overridden by specifing the '-all' option.  See the develper notes on how to specify your own set of favorvite numbers for each game.
 
 Once the '-all' is specified that method becomes the new default. To switch back to the prior default selection method the file, **JackPot-HotNums.csv** must be deleted.
 ***
-Now the drawing for each game has been completed.
+Once the drawing for each game has been completed.
 
-If the script was used to generate each games winning numbers, then execute the following command to determine if you have won any money.
+If the **Get-JackPot** script was used to generate each game's winning numbers, then execute the following command to determine if you have won any money.
 
     PS> Get-JackPot -online -update
 
 Queries the lottery web page and then extracts and displays the current game results.
     
-Next the winning results are compared to the picked numbers for thegame and a report is generated showing of balls matched per game.
+Next the winning results are compared to the picked numbers for the game and a report is generated showing the balls matched per game.
 
 The recent game picks in the file, **JackPot-Picks.csv** are updated with the winning results and the match count is then moved to the file **JackPot-PickHostory.csv**. Afterwards, the **JackPot-Picks.csv** file is removed.
+
+![GameMatch](https://github.com/cadayton/JackPot/wiki/Images/Game-Match.png)
+
+With the output displayed from the command **'Get-JackPot -online -update'**, we see that the 'DailyGame' is the only potential winning ticket.

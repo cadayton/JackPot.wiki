@@ -12,7 +12,7 @@ displayed by entering, the following command.
 Script | Description
 ------ | -----------
 [[Setting up Get-JackPot | https://github.com/cadayton/JackPot/wiki/Setup]] | Installing & Configuring Get-JackPot
-[[The Game Workflow | https://github.com/cadayton/JackPot/wiki/Game-Workflow]] | Basic execution steps and examples
+[[The Game Workflow | https://github.com/cadayton/JackPot/wiki/Game-Workflow]] | Routine steps and examples for playing a lottery game.
 
 ***
 
