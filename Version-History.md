@@ -1,5 +1,6 @@
 Date | Version | Description
 ---- | ------- | -----------
+04/01/2017 | 2.1.1 | Fix logic error with selection of game numbers.
 03/27/2017 | 2.1.0 | Added feature to evaluate picked numbers against winning numbers.
 03/24/2017 | 2.0.0 | Added feature to generate a set of winning numbers.
 ***
@@ -17,7 +18,7 @@ The selection of game numbers is randomly choosen based on a set of numbers defi
 
 ![Numbers](https://github.com/cadayton/JackPot/wiki/Images/GameNumbers.png)
 
-The $HotArray definition as shown above consists of a set of numbers that are most frequently choosen for each game.  The first field is always the name of the game and the second field in always a pool of numbers. Numbers selected for each game played are randomly selected from the game's pool of numbers.
+The $HotArray definition as shown above consists of a set of numbers that are most frequently choosen for each game.  The first field is always the name of the game and the second field is always a pool of numbers. Numbers selected for each game played are randomly selected from the game's pool of numbers.
 
 PowerBall and MegaMillion are unique in that they have a second pool of numbers upon which a random selection of a single number is performed.  I call this the game ball, but offically they are named the PowerBall and the MegaBall.
 
