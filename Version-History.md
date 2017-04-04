@@ -14,7 +14,7 @@ The code structure of the **Get-JackPot** script (spacing, indentation and etc..
 
 # Modifying the game selection numbers
 
-The selection of game numbers is randomly choosen based on a set of numbers defined in an array collections of objects containing 2 or 3 fields separated by a comma depending on the game.
+The selection of game numbers is randomly chosen based on a set of numbers defined in an array collections of objects containing 2 or 3 fields separated by a comma depending on the game.
 
 ![Numbers](https://github.com/cadayton/JackPot/wiki/Images/GameNumbers.png)
 
