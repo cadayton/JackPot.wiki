@@ -6,7 +6,7 @@ The output should appear simliar to this.
 
 ![Current](https://github.com/cadayton/JackPot/wiki/Images/Current-Games.png)
 
-If errors occurred executing the above command, then resolve the issue before executing anyother commands.
+If errors occurred executing the above command, then resolve the issue before executing any other commands.
 
 The above command invokes a web request to http://www.walottery.com/WinningNumbers and extracts the game data to be displayed on the PowerShell console. No data on your local computer is updated when running this command.
 ***
@@ -32,8 +32,8 @@ Generates 2 sets winning numbers for the 'PowerBall' game and places the bets in
 
 With these numbers in hand, go to your local lottery store and complete the game card.
 
-By default only the most frequent winning numbers for the game are candidiates for selection.  The default selection process
-can be overridden by specifing the '-all' option.  See the develper notes on how to specify your own set of favorvite numbers for each game.
+By default only the most frequent winning numbers for the game are candidates for selection.  The default selection process
+can be overridden by specifing the '-all' option.  See the developer notes on how to specify your own set of favorite numbers for each game.
 
 Once the '-all' is specified that method becomes the new default. To switch back to the prior default selection method the file, **JackPot-HotNums.csv** must be deleted.
 ***
