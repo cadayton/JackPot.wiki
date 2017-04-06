@@ -1,4 +1,4 @@
-To use the character base menu system rather than using the command line options excute **Get-JackPot** without specifying any command line options.
+To use the character base menu system rather than using the command line options execute **Get-JackPot** without specifying any command line options.
 
     PS> Get-JackPot
 

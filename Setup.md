@@ -2,7 +2,9 @@ With newer versions of Windows, PowerShell is installed by default but not likel
 
 Using either Cortana or the 'Run', enter or select 'PowerShell' to launch the PowerShell console. Once the PowerShell console window is displayed enter the following command.
 
-    Ps> set-executionpolicy -unrestricted
+    PS> set-executionpolicy -unrestricted
+
+**Above command use 'Run As Administrator'**
 
 There are basically two ways to install the **Get-JackPot**.  For those not that familiar with PowerShell or Windows, the easiest is to use the **Install-Script** command.
 
